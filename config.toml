@@ -1,0 +1,57 @@
+[bot]
+token = "${BOT_TOKEN}"
+owners = ["${BOT_OWNERS}"]
+support_contact = "${BOT_SUPPORT}"
+
+[vpn_panel]
+base_url = "${VPN_BASE_URI}"
+api_key = "${VPN_API_KEY}"
+
+[logs]
+show_datetime = true
+datetime_format = "%Y-%m-%d %H:%M:%S"
+show_debug_logs = true
+time_in_utc = false
+renderer = "console"
+use_colors_in_console = true
+
+
+#CHANGED
+#[bot]
+# Bot token (Замените на ваш!)
+#token = "8014597136:AAGp0eEqJgnniZ3_2w0A4PrZY19iiwELQuU"
+
+# Bot owners (Замените на ваш ID!)
+owners = [956538433]
+
+# Support contact (ID поддержки - username или ID)
+#support_contact = "@support_username"
+
+# VPN Panel Configuration
+#[vpn_panel]
+# VPN Panel URL (Замените на ваш!)
+#base_url = "https://bzpanel.marza.online:17033/a384a81d7c4a10333fe10f9d8945ed9e/api/v1"
+# VPN Panel API Key (Замените на ваш!)
+api_key = "f3a47fc769c1058756d635c4cbbcfe1d6440e21ddfbfcbf316af2fbfa46a3867"
+
+#[logs]
+# true, if the log should display date and time of events
+#show_datetime = true
+
+# Date and time format in logs
+#datetime_format = "%Y-%m-%d %H:%M:%S"
+
+# true if you need to display logs of all levels, including debug
+# false if everything EXCEPT debug
+#show_debug_logs = true
+
+# true, if date and time should be displayed in UTC
+#time_in_utc = false
+
+# Logs format: json or console
+#renderer = "console"
+
+# true if the "console" format should have color output
+# (may not be available on every OS)
+# see https://www.structlog.org/en/stable/getting-started.html#your-first-log-entry
+#use_colors_in_console = true
